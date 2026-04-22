@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "@nestjs/sequelize": "^11.0.1",
+    "pg": "^8.20.0",
+    "sequelize": "^6.37.8",
+    "sequelize-typescript": "^2.1.6",
+    "tsc": "^2.0.4"
+  },
+  "devDependencies": {
+    "@types/sequelize": "^4.28.20",
+    "typescript": "^6.0.3"
+  }
+}
